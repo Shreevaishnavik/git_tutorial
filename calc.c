@@ -16,8 +16,15 @@ int main(){
 		case '-':
 			res=a-b;
 			break;
+		case '*':
+			res=a*b;
+			break;
+		case '/':
+			res=a/b;
+			break;
 		default:
 			printf("INVALID OPERATOR");
+
 	}
 	printf("RESULT = %d",res);
 	return 0;
